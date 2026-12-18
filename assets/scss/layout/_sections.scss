@@ -17,6 +17,11 @@
             border-right: none;
         }
 
+        // clear the round nav avatar that hangs below the navbar
+        @include media-breakpoint-up(lg) {
+            padding-top: 120px;
+        }
+
     }
 }
 

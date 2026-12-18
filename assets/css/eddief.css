@@ -11628,6 +11628,12 @@ pre .code {
   border-right: none;
 }
 
+@media (min-width: 992px) {
+  .about-section .about-card {
+    padding-top: 120px;
+  }
+}
+
 .contact {
   position: relative;
   min-height: 700px;
