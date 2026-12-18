@@ -54,3 +54,20 @@ $(window).on("load", function() {
         }), !1
     });
 });
+
+// contact form: open the visitor's email app with the message pre-filled
+function buildContactMailto(form) {
+    var name = form.name.value.trim();
+    var email = form.email.value.trim();
+    var message = form.message.value.trim();
+    var subject = "Message from " + name + " (via portfolio site)";
+    var body = message + "\n\n---\nFrom: " + name + "\nReply to: " + email;
+    return "mailto:eddiefuentes@myyahoo.com"
+        + "?subject=" + encodeURIComponent(subject)
+        + "&body=" + encodeURIComponent(body);
+}
+
+$("#contact-form").on("submit", function(event) {
+    event.preventDefault();
+    window.location.href = buildContactMailto(this);
+});
